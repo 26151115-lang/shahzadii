@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balochi Dress Store</title>
+<meta name="description" content="Sada Balochi dress, makeup, paintings sale and jewellery sale. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--g:#0A2A2B;--p:#0F3739;--l:#1F5A59;--i:#F4EFE6;--m:#B9CFCB;--r:#C42B25;--y:#E8B04A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--g);color:var(--i);font:16px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--y)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+@media(max-width:600px){.wrap{padding:0 16px}}
+
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:20px;padding-bottom:20px}
+.brand{display:flex;align-items:center;gap:14px;font-family:Syne,Inter,sans-serif;font-weight:800;font-size:22px}
+.dia{display:block;flex:none;width:10px;height:10px;background:var(--y);transform:rotate(45deg)}
+.brand .dia{width:14px;height:14px;background:var(--r)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:500}
+nav a{color:var(--i);text-decoration:none;padding:10px 0}
+nav a:hover{color:var(--y)}
+
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
+
+.hero .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:40px;padding-bottom:88px}
+.hero-text{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.hero h1{font-weight:800;font-size:clamp(36px,5.4vw,64px);line-height:1.02;text-wrap:balance}
+.hero p{margin:0;font-size:18px;color:var(--m);max-width:500px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;background:var(--r);color:var(--i);text-decoration:none;font-weight:600}
+.btn:hover{background:#A9231E;color:var(--i)}
+.btn.line{background:none;border:1px solid var(--y);color:var(--y)}
+.btn.line:hover{background:var(--y);color:var(--g)}
+.btn.big{min-height:48px;padding:0 28px}
+.hero-pic{flex:1 1 340px;min-width:0}
+.frame{position:relative;padding:0 24px 24px 0}
+.frame .band{position:absolute;inset:24px 0 0 24px;height:auto}
+.frame img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+
+.band{height:28px;background-color:var(--r);background-image:radial-gradient(circle at 50% 50%,var(--i) 0 2.5px,transparent 3px),linear-gradient(135deg,var(--g) 25%,transparent 25%),linear-gradient(225deg,var(--g) 25%,transparent 25%),linear-gradient(315deg,var(--g) 25%,transparent 25%),linear-gradient(45deg,var(--g) 25%,transparent 25%);background-size:28px 28px}
+
+section.block{padding:56px 0 40px}
+section.block.first{padding-top:88px}
+section.block.last{padding-bottom:88px}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:40px}
+.head .t{display:flex;flex-direction:column;gap:12px}
+.head h2{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.1}
+.head p{margin:0;color:var(--m);max-width:420px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px}
+.grid.four{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{min-width:0;background:var(--p);border:1px solid var(--l);display:flex;flex-direction:column}
+.media{position:relative}
+.media img,.slot{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.card.sq .media img{aspect-ratio:1/1}
+.tag{position:absolute;left:0;bottom:20px;background:var(--i);color:var(--g);padding:8px 16px;display:flex;align-items:baseline;gap:10px;font-size:18px;font-weight:600}
+.tag s{font-size:14px;font-weight:400;color:#566866}
+.sale{position:absolute;top:16px;left:0;background:var(--r);color:var(--i);padding:4px 12px;font-size:12px;font-weight:600;letter-spacing:.12em}
+.body{padding:24px;display:flex;flex-direction:column;gap:8px}
+.body h3{font-weight:700;font-size:22px}
+.body p{margin:0;font-size:14px;color:var(--m)}
+.body .btn{margin-top:8px}
+
+.slot{display:flex;align-items:center;justify-content:center;--d:var(--r);--dot:var(--i);background-color:var(--d);background-image:radial-gradient(circle at 50% 50%,var(--dot) 0 3.5px,transparent 4px),linear-gradient(135deg,var(--p) 25%,transparent 25%),linear-gradient(225deg,var(--p) 25%,transparent 25%),linear-gradient(315deg,var(--p) 25%,transparent 25%),linear-gradient(45deg,var(--p) 25%,transparent 25%);background-size:40px 40px}
+.slot.gold{--d:var(--y);--dot:var(--r)}
+.slot.ivory{--d:var(--i);--dot:var(--r)}
+.slot span{background:var(--g);color:var(--i);padding:8px 14px;font-size:14px;font-weight:600}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.gallery img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+
+#contact{background:var(--r);padding:88px 0}
+#contact .wrap{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center}
+.c-text{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.c-text .eyebrow{color:var(--i)}
+.c-text .dia{background:var(--i)}
+.c-text h2{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.1}
+.c-text p{margin:0;font-size:18px;max-width:460px}
+.c-card{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px;background:var(--g);padding:32px}
+.c-card .k{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--y)}
+.c-card .v{font-size:22px;font-weight:600;overflow-wrap:anywhere}
+.wa{background:#25D366;color:#06301A}
+.wa:hover{background:#1FB757;color:#06301A}
+
+footer{padding:24px 16px;text-align:center;font-size:14px;color:var(--m)}
+
+.float-wa{position:fixed;right:16px;bottom:16px;z-index:10;display:flex;align-items:center;min-height:48px;padding:0 20px;background:#25D366;color:#06301A;text-decoration:none;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+.float-wa:hover{background:#1FB757;color:#06301A}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<div class="brand"><span class="dia" aria-hidden="true"></span><span id="shopName">Balochi Dress Store</span></div>
+<nav>
+<a href="#dress">Balochi Dress</a>
+<a href="#makeup">Makeup</a>
+<a href="#paintings">Paintings Sale</a>
+<a href="#jewellery">Jewellery Sale</a>
+<a href="#contact">Order</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap">
+<div class="hero-text">
+<div class="eyebrow"><span class="dia" aria-hidden="true"></span><span>Balochi · Makeup · Art · Jewellery</span></div>
+<h1>Balochi dress, makeup, paintings and jewellery</h1>
+<p>Hand-picked pieces, with the price written next to every one. Paintings and jewellery are on sale now.</p>
+<div class="row">
+<a class="btn big" href="#dress">See Balochi dress</a>
+<a class="btn big line" href="#paintings">See sale items</a>
+</div>
+</div>
+<div class="hero-pic">
+<div class="frame">
+<div class="band" aria-hidden="true"></div>
+<img src="images/teal-dupatta.png" alt="Woman in a teal Balochi dress with a red embroidered scarf">
+</div>
+</div>
+</div>
+</section>
+
+<div class="band" aria-hidden="true"></div>
+
+<section class="block first" id="dress">
+<div class="wrap">
+<div class="head">
+<div class="t"><div class="eyebrow"><span class="dia" aria-hidden="true"></span><span>Plain dress</span></div><h2>Sada Balochi Dress</h2></div>
+<p>Plain Balochi dresses. The price is for one dress.</p>
+</div>
+<div class="grid" id="gridDress"></div>
+</div>
+</section>
+
+<section class="block" id="makeup">
+<div class="wrap">
+<div class="head">
+<div class="t"><div class="eyebrow"><span class="dia" aria-hidden="true"></span><span>Beauty</span></div><h2>Makeup</h2></div>
+<p>Everyday and occasion makeup, each with its price.</p>
+</div>
+<div class="grid four" id="gridMakeup"></div>
+</div>
+</section>
+
+<section class="block" id="paintings">
+<div class="wrap">
+<div class="head">
+<div class="t"><div class="eyebrow"><span class="dia" aria-hidden="true"></span><span>On sale</span></div><h2>Paintings Sale</h2></div>
+<p>Each painting shows the old price and the sale price.</p>
+</div>
+<div class="grid" id="gridPaintings"></div>
+</div>
+</section>
+
+<section class="block last" id="jewellery">
+<div class="wrap">
+<div class="head">
+<div class="t"><div class="eyebrow"><span class="dia" aria-hidden="true"></span><span>On sale</span></div><h2>Jewellery Sale</h2></div>
+<p>Sets and single pieces at sale prices.</p>
+</div>
+<div class="grid four" id="gridJewellery"></div>
+</div>
+</section>
+
+<div class="band" aria-hidden="true"></div>
+
+<section class="block first last" id="gallery">
+<div class="wrap">
+<div class="head">
+<div class="t"><div class="eyebrow"><span class="dia" aria-hidden="true"></span><span>Gallery</span></div><h2>Our look</h2></div>
+<p>A few photos from the shop.</p>
+</div>
+<div class="gallery">
+<img src="images/black-dress.png" alt="Black Balochi dress with red embroidery">
+<img src="images/kaftans.png" alt="Three long dresses in maroon and cream with gold embroidery">
+<img src="images/teal-dupatta.png" alt="Woman in a teal Balochi dress with a red embroidered scarf">
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="c-text">
+<div class="eyebrow"><span class="dia" aria-hidden="true"></span><span>Order</span></div>
+<h2>How to order</h2>
+<p>Tap Order on any item. WhatsApp opens with the item name and price already written. We will confirm your order and the delivery.</p>
+<div class="row">
+<a class="btn big wa" id="waMain" href="#">Chat on WhatsApp</a>
+<a class="btn big line" id="mapMain" href="#" target="_blank" rel="noopener" style="border-color:#F4EFE6;color:#F4EFE6">Open shop location</a>
+</div>
+</div>
+<div class="c-card">
+<div><div class="k">WhatsApp</div><div class="v" id="waText"></div></div>
+<div><div class="k">Shop address</div><div class="v" id="addrText"></div></div>
+<div><div class="k">Open</div><div class="v" id="hoursText"></div></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>Prices are in Pakistani rupees (Rs.)</footer>
+
+<a class="float-wa" id="waFloat" href="#">Chat on WhatsApp</a>
+
+<script>
+/* ============ EDIT THIS PART ============ */
+var CONFIG = {
+  shopName: "Balochi Dress Store",
+  whatsapp: "92XXXXXXXXXX",          // country code + number, no + and no spaces. Example: 923001234567
+  address: "[YOUR SHOP ADDRESS]",    // full address, used for Google Maps too
+  hours: "[OPENING HOURS]"
+};
+
+// To change a price or name, edit the lines below.
+// img: put a photo in the images folder and write its path. Leave img out to show the pattern box.
+var DRESS = [
+  { name: "Sada Balochi Dress, Style 1", meta: "Black with red embroidery · Sizes [SIZES]", price: "Rs. [YOUR PRICE]", img: "images/black-dress.png", alt: "Black Balochi dress with red embroidery", pos: "50% 22%" },
+  { name: "Sada Balochi Dress, Style 2", meta: "Maroon and cream with gold work · Sizes [SIZES]", price: "Rs. [YOUR PRICE]", img: "images/kaftans.png", alt: "Three long dresses in maroon and cream with gold embroidery" }
+];
+var MAKEUP = [
+  { name: "Complete Makeup Kit", meta: "Palette, lipstick, liner and more · Brand [BRAND]", price: "Rs. [YOUR PRICE]", img: "images/makeup-1.png", alt: "Makeup kit with eyeshadow palette, lipsticks, powders and brushes" },
+  { name: "Lipstick and Eyeliner Collection", meta: "Lipsticks, liners, mascara · Brand [BRAND]", price: "Rs. [YOUR PRICE]", img: "images/makeup-2.png", alt: "Collection of lipsticks, eyeliners, mascara and eyeshadow" },
+  { name: "Face Makeup Set", meta: "Primer, foundation, powder, pencils · Brand [BRAND]", price: "Rs. [YOUR PRICE]", img: "images/makeup-3.png", alt: "Face makeup set with primer, foundation, powder and lip pencils" },
+  { name: "Makeup Box Set", meta: "Brushes, palettes, nail polish, box · Brand [BRAND]", price: "Rs. [YOUR PRICE]", img: "images/makeup-4.png", alt: "Makeup box set with brushes, palettes, nail polish and foundation" }
+];
+var PAINTINGS = [
+  { name: "Painting, [PAINTING TITLE]", meta: "Size [SIZE] · Medium [MEDIUM]", price: "Rs. [SALE PRICE]", old: "Rs. [OLD PRICE]", label: "Painting photo" },
+  { name: "Painting, [PAINTING TITLE]", meta: "Size [SIZE] · Medium [MEDIUM]", price: "Rs. [SALE PRICE]", old: "Rs. [OLD PRICE]", label: "Painting photo" },
+  { name: "Painting, [PAINTING TITLE]", meta: "Size [SIZE] · Medium [MEDIUM]", price: "Rs. [SALE PRICE]", old: "Rs. [OLD PRICE]", label: "Painting photo" }
+];
+var JEWELLERY = [
+  { name: "Bridal Jewellery Set", meta: "Choker, tikka, earrings, matha patti · Material [MATERIAL]", price: "Rs. [SALE PRICE]", old: "Rs. [OLD PRICE]", img: "images/jewellery-1.png", alt: "Bridal jewellery set with choker, tikka, earrings and matha patti" },
+  { name: "Necklace and Earring Sets", meta: "Gold and stone sets · Material [MATERIAL]", price: "Rs. [SALE PRICE]", old: "Rs. [OLD PRICE]", img: "images/jewellery-2.png", alt: "Gold and stone necklace and earring sets on pink velvet" },
+  { name: "Gold Pearl Jhumka Earrings", meta: "Gold finish with pearls · Material [MATERIAL]", price: "Rs. [SALE PRICE]", old: "Rs. [OLD PRICE]", img: "images/jewellery-3.png", alt: "Gold jhumka earrings with pearl drops" },
+  { name: "Colourful Jhumka Earrings", meta: "Coloured stones and pearls · Material [MATERIAL]", price: "Rs. [SALE PRICE]", old: "Rs. [OLD PRICE]", img: "images/jewellery-4.png", alt: "Colourful jhumka earrings with white pearl drops" }
+];
+/* ============ END OF EDIT PART ============ */
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function waLink(msg){return "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);}
+function mapLink(){return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.address);}
+
+function card(p, kind, slotClass, sale){
+  var media;
+  if (p.img) {
+    media = '<img src="' + esc(p.img) + '" alt="' + esc(p.alt || p.name) + '"' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + '>';
+  } else {
+    media = '<div class="slot ' + slotClass + '"><span>' + esc(p.label || "Photo") + '</span></div>';
+  }
+  var tag = sale
+    ? '<span class="sale">SALE</span><span class="tag"><span>' + esc(p.price) + '</span><s>' + esc(p.old) + '</s></span>'
+    : '<span class="tag">' + esc(p.price) + '</span>';
+  var msg = "Assalam o Alaikum. I want to order: " + p.name + " (" + p.price + ")";
+  return '<article class="card ' + kind + '"><div class="media">' + media + tag + '</div>' +
+    '<div class="body"><h3>' + esc(p.name) + '</h3><p>' + esc(p.meta) + '</p>' +
+    '<a class="btn" href="' + waLink(msg) + '" target="_blank" rel="noopener">Order on WhatsApp</a></div></article>';
+}
+function fill(id, list, kind, slotClass, sale){
+  document.getElementById(id).innerHTML = list.map(function(p){return card(p, kind, slotClass, sale);}).join("");
+}
+fill("gridDress", DRESS, "sq", "", false);
+fill("gridMakeup", MAKEUP, "sq", "", false);
+fill("gridPaintings", PAINTINGS, "", "gold", true);
+fill("gridJewellery", JEWELLERY, "sq", "ivory", true);
+
+document.getElementById("shopName").textContent = CONFIG.shopName;
+document.title = CONFIG.shopName;
+document.getElementById("waText").textContent = "+" + CONFIG.whatsapp;
+document.getElementById("addrText").textContent = CONFIG.address;
+document.getElementById("hoursText").textContent = CONFIG.hours;
+var hello = waLink("Assalam o Alaikum. I want to ask about your items.");
+document.getElementById("waMain").href = hello;
+document.getElementById("waFloat").href = hello;
+document.getElementById("waMain").target = "_blank";
+document.getElementById("waFloat").target = "_blank";
+document.getElementById("mapMain").href = mapLink();
+</script>
+</body>
+</html>
